@@ -16,7 +16,8 @@
 
 ```
 {{ _category }} {% set category_names = _category|split('/') %}
-{{ category_names[0] }} {{ category_names[1] }} {{ category_names[2] }} {{ category_names[3] }} ...
+  {{ category_names[0] }} {{ category_names[1] }} 
+  {{ category_names[2] }} {{ category_names[3] }} ...
 ```
 
 **Check whether there is a parent product or not**
