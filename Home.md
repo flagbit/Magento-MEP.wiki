@@ -14,29 +14,37 @@
 
 **Export category path into individual columns**
 
-`{{ _category }}"{% set category_names = _category|split('/') %}\t"{{ category_names[0] }}"\t"{{ category_names[1] }}"\t"{{ category_names[2] }}"\t"{{ category_names[3] }}`
+```
+{{ _category }} {% set category_names = _category|split('/') %}
+{{ category_names[0] }} {{ category_names[1] }} {{ category_names[2] }} {{ category_names[3] }} ...
+```
 
 **Check whether there is a parent product or not**
 
 If the ID of the parent product and the ID of the Simples are not the same then there is no parent product. This is only to simple products which are not visible (visibility 1) tested.
 
-`{% if (entity_id != entity_id_1) and (visibility == '1') or (visibility == '2') or (visibility == '4') %}
+```
+{% if (entity_id != entity_id_1) and (visibility == '1') or (visibility == '2') or (visibility == '4') %}
         {{ Additional output }}
-{% endif %}`
+{% endif %}
+```
 
 **Export different images from different type like base, simple or thumbnail (you also need to add the image attribute three times)**
 
-`bild1;bild2;bild3;
-{{ image_url }};{{ image_url_1 }};{{ image_url_2 }};`
+```bild1;bild2;bild3;
+{{ image_url }};{{ image_url_1 }};{{ image_url_2 }};
+```
 
 **Example URL with s-parameter for BCP Modul and some tracking**
 
-`"{{ url }}.html?{% if entity_id != '' %}s={{ entity_id }}&{% endif %}utm_source=affilinet&utm_medium=produktdaten";`
+```
+"{{ url }}.html?{% if entity_id != '' %}s={{ entity_id }}&{% endif %}utm_source=affilinet&utm_medium=produktdaten";
+```
 
 **Remove the last character from the url**
 
-`{{ url|slice(0,-1) }}`
+```{{ url|slice(0,-1) }}```
 
 **Replace some character with nothing**
 
-`{{ url|replace({'"':''}) }}`
+```{{ url|replace({'"':''}) }}```
