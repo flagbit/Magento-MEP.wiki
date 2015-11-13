@@ -40,7 +40,8 @@ or (visibility == '4') %}
 **Example URL with s-parameter for BCP Modul and some tracking**
 
 ```
-"{{ url }}.html?{% if entity_id != '' %}s={{ entity_id }}&{% endif %}utm_source=affilinet&utm_medium=produktdaten";
+"{{ url }}.html?{% if entity_id != '' %}s={{ entity_id }}&{% endif }
+utm_source=affilinet&utm_medium=produktdaten";
 ```
 
 **Remove the last character from the url**
