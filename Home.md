@@ -25,7 +25,8 @@
 If the ID of the parent product and the ID of the Simples are not the same then there is no parent product. This is only to simple products which are not visible (visibility 1) tested.
 
 ```
-{% if (entity_id != entity_id_1) and (visibility == '1') or (visibility == '2') or (visibility == '4') %}
+{% if (entity_id != entity_id_1) and (visibility == '1') or (visibility == '2') 
+or (visibility == '4') %}
         {{ Additional output }}
 {% endif %}
 ```
