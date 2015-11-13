@@ -5,7 +5,7 @@
 **Filter empty or wrong image url's, just put out the image when it has a png,jpg or jpeg at the end and if not we put a placeholder image**
 
 `{% if ( 'jpg' in image ) or ( 'jpeg' in image ) or ( 'png' in image )  %}{{ image }}{% else %}
-{% set image = 'http://www.yourdomain.de/media/.../image.jpg' %}
+{% set image = 'http://www.domain.de/media/.../image.jpg' %}
 {% endif %}`
 
 **Export category path into individual columns**
