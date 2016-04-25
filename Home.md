@@ -60,4 +60,4 @@ utm_source=affilinet&utm_medium=produktdaten";
             {% set optionsName = ' ' ~ optionsName ~ ' ' ~ value.title  %}
         {% endfor %}
     {% endfor %}
-{% endif %} ```
+{% endif %}
