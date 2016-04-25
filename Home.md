@@ -51,3 +51,13 @@ utm_source=affilinet&utm_medium=produktdaten";
 **Replace some character with nothing**
 
 ```{{ url|replace({'"':''}) }}```
+
+**Use custom options example**
+```{% set optionsName = '' %}
+{% if _options is not empty %}
+    {% for option in _options if option.values is not empty %}
+        {% for value in option.values if value.price <= 0 and value.sku is empty %}
+            {% set optionsName = ' ' ~ optionsName ~ ' ' ~ value.title  %}
+        {% endfor %}
+    {% endfor %}
+{% endif %}```
